@@ -6,6 +6,8 @@
 This no longer worked as of July 2026 due to an update on Chaturbate, at least that's when I noticed. This has been fixed but I can't be bothered updating the whole github project.
 So if you want the new version, you can find it here: https://mega.nz/folder/Z0hkkJqS#RFX5MjrbqN7Rq4qpHIc6gA
 It currently works as of 2026.12.25.
+Information below might be inaccurate, but for the most part it has the same features.
+
 
 This tool can automatically scrape chaturbate streams to grab the .ts stream files.
 
