@@ -8,7 +8,6 @@ So if you want the new version, you can find it here: https://mega.nz/folder/Z0h
 It currently works as of 2026.12.25.
 Information below might be inaccurate, but for the most part it has the same features.
 
-
 This tool can automatically scrape chaturbate streams to grab the .ts stream files.
 
 Originally I used OBS to record streams, which is painful and stupid on so many levels, plus is limited to 1 stream at any given time. So I got this script made with ChatGPT and it works wonders and figured I'd share.
