@@ -2,6 +2,11 @@
 <img width="842" height="599" alt="image" src="https://github.com/user-attachments/assets/74372a60-fea5-4d32-9771-88b36c821cbe" />
 
 
+# UPDATE:
+This no longer worked as of July 2026 due to an update on Chaturbate, at least that's when I noticed. This has been fixed but I can't be bothered updating the whole github project.
+So if you want the new version, you can find it here: https://mega.nz/folder/Z0hkkJqS#RFX5MjrbqN7Rq4qpHIc6gA
+It currently works as of 2026.12.25.
+
 This tool can automatically scrape chaturbate streams to grab the .ts stream files.
 
 Originally I used OBS to record streams, which is painful and stupid on so many levels, plus is limited to 1 stream at any given time. So I got this script made with ChatGPT and it works wonders and figured I'd share.
